@@ -3,9 +3,11 @@
 using namespace std;
 int main() {
 	int Subjectnumber;
-	string Subjectame;
+	string Subjectame, Studentname;
 	double Studentscore, Totalscore = 0;
 
+	cout << "Enter the student name: "; // Ask the user for student name 
+	getline(cin, Studentname); // Allows for fullnames with spaces
 	cout << "Enter the number of subject: "; // Ask the user for the number of subjects 
 	cin >> Subjectnumber;
 
@@ -22,6 +24,8 @@ int main() {
 
 		cin.ignore();
 	}
+	cout << "Student name: " << Studentname << endl;
 	cout << "\nTotal score of all subjects: " << Totalscore << endl;
 	return 0;
+
 }
